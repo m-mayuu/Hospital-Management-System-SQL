@@ -94,8 +94,22 @@ Hospital-Management-System-SQL/
 3. Run the data insertion SQL file.
 4. Open and execute `queries/04_queries.sql` in MySQL.
 
+## 📸 Sample Results
+
+### Database Tables
+![Database Tables](screenshots/database-tables.png)
+
+### Appointment Query
+![Appointment Query](screenshots/appointment-results.png)
+
+### Query Result
+![Query Result](screenshots/query-results.png)
+
+
 ## 👨‍💻 Author
 
 **Mayur Prakash Mali**
 
 **B.Sc. Computer Science**
+
+
