@@ -1,0 +1,2 @@
+CREATE DATABASE Hospital_Management_System;
+USE Hospital_Management_System;
